@@ -1,0 +1,7 @@
+numpy==1.23.5
+opencv-python==4.8.1.78
+insightface==0.7.3
+onnxruntime>=1.15.0
+scipy
+tqdm
+gradio
